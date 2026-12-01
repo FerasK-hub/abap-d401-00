@@ -1,0 +1,11 @@
+@EndUserText.label: 'Demo'
+@MappingRole: true
+define role Z00_I_CARRIER {
+    grant 
+        select
+            on
+                Z00_I_CARRIER
+                    where
+                        (AirlineID) = aspect pfcg_auth( /LRN/CARR,/LRN/CARR,ACTVT = '03'   );
+                        
+}

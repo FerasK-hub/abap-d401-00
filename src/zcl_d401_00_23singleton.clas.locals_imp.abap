@@ -1,0 +1,17 @@
+CLASS lcl_demo_01 DEFINITION CREATE PRIVATE FINAL.
+
+  PUBLIC SECTION.
+    CLASS-DATA gv_instance TYPE REF TO lcl_demo_01.
+    CLASS-METHODS class_constructor.
+  PROTECTED SECTION.
+  PRIVATE SECTION.
+
+ENDCLASS.
+
+CLASS lcl_demo_01 IMPLEMENTATION.
+
+  METHOD class_constructor.
+    gv_instance = NEW #(  ).
+  ENDMETHOD.
+
+ENDCLASS.
